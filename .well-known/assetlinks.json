@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.changeonjeon.twa",
+        "sha256_cert_fingerprints": ["97:21:C0:10:66:DE:6C:7E:36:D7:D2:0B:FC:8F:A0:FE:84:18:28:35:C0:A2:20:66:D1:7E:73:A8:03:2E:22:E5"]
+      }
+    }]
